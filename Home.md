@@ -1,5 +1,5 @@
-Welcome to the AnimationLoader wiki!
+#Welcome to the AnimationLoader wiki!
 
-Description of the manifest.xml
+Explanations of changes made to AnimationLoader:
 
-[Manifest](<https://github.com/IllusionMods/AnimationLoader/wiki/manifest.xml>)
+1- Manifest extensions [MANIFEST.XML](<https://github.com/IllusionMods/AnimationLoader/wiki/manifest.xml>)
