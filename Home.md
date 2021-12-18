@@ -1,4 +1,4 @@
-#Welcome to the AnimationLoader wiki!
+# Welcome to the AnimationLoader wiki!
 
 Explanations of changes made to AnimationLoader:
 
