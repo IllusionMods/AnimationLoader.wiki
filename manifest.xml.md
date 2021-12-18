@@ -111,7 +111,7 @@ section or marked individually.
   </AnimationLoader>
 ```
 Here both animations will load in KK and KKS.  **Animation 1** will load in KK with NeeckDonorId 0
-and in KKS with NeckDonorId 55.
+and in KKS with NeckDonorId 55. Thanks to @GeBo1 for this.
 
 Resuming:
 
